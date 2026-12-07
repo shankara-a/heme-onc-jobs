@@ -1,38 +1,38 @@
 {
- "generated_at": "2026-12-06T12:57:36.498096+00:00",
- "total": 1042,
+ "generated_at": "2026-12-07T12:59:08.864853+00:00",
+ "total": 1020,
  "by_source": {
   "asco": {
-   "raw": 323,
-   "kept": 248
+   "raw": 313,
+   "kept": 238
   },
   "nejm": {
-   "raw": 835,
-   "kept": 594
+   "raw": 830,
+   "kept": 589
   },
   "ihe": {
-   "raw": 736,
-   "kept": 182
+   "raw": 738,
+   "kept": 181
   },
   "nature": {
-   "raw": 113,
+   "raw": 93,
    "kept": 21
   },
   "science": {
-   "raw": 12,
-   "kept": 5
+   "raw": 13,
+   "kept": 6
   },
   "ash": {
-   "raw": 113,
-   "kept": 100
+   "raw": 106,
+   "kept": 93
   },
   "practicematch": {
    "raw": 0,
    "kept": 0
   },
   "workday": {
-   "raw": 7,
-   "kept": 3
+   "raw": 6,
+   "kept": 1
   },
   "greenhouse": {
    "raw": 37,
@@ -43,42 +43,42 @@
    "kept": 31
   },
   "stanford": {
-   "raw": 2,
-   "kept": 2
+   "raw": 1,
+   "kept": 1
   }
  },
  "by_state": {
-  "CA": 105,
+  "CA": 104,
   "PA": 82,
   "FL": 74,
-  "NY": 67,
-  "OH": 47,
-  "NC": 41,
+  "NY": 57,
+  "OH": 46,
+  "TX": 40,
   "MA": 40,
-  "TX": 39,
+  "NC": 39,
   "VA": 37,
+  "IN": 35,
   "MD": 35,
-  "IN": 34,
   "MO": 29,
   "KY": 29,
-  "WI": 28,
   "IL": 28,
-  "WV": 24,
+  "WI": 24,
+  "CO": 23,
   "OR": 23,
   "CT": 23,
-  "CO": 22,
-  "WA": 21,
+  "WV": 21,
+  "WA": 20,
   "AZ": 18,
   "ME": 15,
   "TN": 14,
   "GA": 13,
   "HI": 12,
   "IA": 12,
-  "??": 12,
-  "MI": 11,
+  "MI": 10,
+  "??": 10,
+  "SC": 9,
   "NH": 9,
   "NM": 9,
-  "SC": 9,
   "NJ": 9,
   "MT": 8,
   "MN": 7,
@@ -99,14 +99,14 @@
   "WY": 1
  },
  "by_type": {
-  "academic": 491,
-  "community": 360,
+  "academic": 480,
+  "community": 351,
   "locums": 164,
-  "industry": 15,
+  "industry": 13,
   "government": 11,
   "unknown": 1
  },
- "salary_disclosed": 358,
- "effort_known": 76,
- "llm_enriched": 359
+ "salary_disclosed": 338,
+ "effort_known": 74,
+ "llm_enriched": 350
 }
