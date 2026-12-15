@@ -1,111 +1,110 @@
 {
- "generated_at": "2026-12-14T13:06:54.978112+00:00",
- "total": 1062,
+ "generated_at": "2026-12-15T13:06:49.665834+00:00",
+ "total": 1067,
  "by_source": {
   "asco": {
-   "raw": 334,
-   "kept": 261
+   "raw": 340,
+   "kept": 266
   },
   "nejm": {
-   "raw": 813,
+   "raw": 817,
    "kept": 587
   },
   "ihe": {
-   "raw": 728,
+   "raw": 729,
    "kept": 184
   },
   "nature": {
-   "raw": 110,
-   "kept": 24
+   "raw": 112,
+   "kept": 25
   },
   "science": {
-   "raw": 12,
+   "raw": 13,
    "kept": 5
   },
   "ash": {
-   "raw": 145,
-   "kept": 121
+   "raw": 148,
+   "kept": 124
   },
   "practicematch": {
    "raw": 0,
    "kept": 0
   },
   "workday": {
-   "raw": 2,
-   "kept": 1
+   "raw": 3,
+   "kept": 2
   },
   "greenhouse": {
-   "raw": 37,
-   "kept": 12
+   "raw": 34,
+   "kept": 11
   },
   "ucrecruit": {
    "raw": 85,
    "kept": 33
   },
   "stanford": {
-   "raw": 2,
-   "kept": 2
+   "raw": 1,
+   "kept": 1
   }
  },
  "by_state": {
-  "CA": 104,
-  "PA": 87,
-  "FL": 71,
-  "NY": 66,
+  "CA": 102,
+  "PA": 84,
+  "NY": 72,
+  "FL": 70,
   "TX": 53,
   "OH": 43,
   "NC": 42,
-  "MA": 40,
-  "VA": 35,
-  "MD": 35,
-  "IN": 33,
-  "IL": 31,
+  "MA": 39,
+  "VA": 37,
+  "IL": 35,
+  "MD": 34,
+  "IN": 32,
   "KY": 29,
-  "WA": 27,
   "MO": 27,
-  "WV": 25,
-  "CO": 23,
+  "WV": 26,
+  "WA": 26,
   "OR": 22,
+  "CO": 22,
   "CT": 22,
-  "WI": 21,
+  "WI": 22,
   "ME": 19,
   "TN": 17,
   "IA": 16,
-  "??": 15,
+  "??": 14,
   "AZ": 13,
   "HI": 12,
   "GA": 12,
-  "MI": 11,
-  "LA": 10,
+  "LA": 11,
+  "MN": 9,
+  "MI": 9,
   "UT": 9,
-  "NH": 8,
+  "NH": 9,
+  "OK": 8,
   "ID": 8,
-  "MN": 8,
   "SC": 8,
   "MT": 8,
   "NJ": 8,
-  "OK": 7,
   "NV": 6,
   "VT": 6,
+  "NM": 5,
   "AR": 5,
   "DE": 4,
-  "NM": 4,
   "KS": 4,
   "AL": 3,
+  "MS": 2,
   "RI": 2,
-  "MS": 1,
-  "SD": 1,
   "ND": 1
  },
  "by_type": {
-  "academic": 506,
-  "community": 367,
-  "locums": 161,
-  "industry": 19,
-  "government": 8,
+  "academic": 515,
+  "community": 364,
+  "locums": 160,
+  "industry": 18,
+  "government": 9,
   "unknown": 1
  },
- "salary_disclosed": 380,
- "effort_known": 70,
- "llm_enriched": 342
+ "salary_disclosed": 387,
+ "effort_known": 66,
+ "llm_enriched": 335
 }
